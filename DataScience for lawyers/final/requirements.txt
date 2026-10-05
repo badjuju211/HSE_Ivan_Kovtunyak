@@ -1,0 +1,10 @@
+requests==2.34.2
+beautifulsoup4==4.15.0
+openpyxl==3.1.5
+python-docx==1.2.0
+ipykernel==7.3.0
+SQLAlchemy==2.0.54
+sentence-transformers==6.1.0
+transformers==5.17.0
+torch==2.14.0
+numpy==2.5.3
