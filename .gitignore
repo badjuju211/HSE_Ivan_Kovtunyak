@@ -1,0 +1,19 @@
+.idea/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.safetensors
+*.gguf
+*.onnx
+*.bin
+*.pt
+*.pth
+*.db
+*.db-wal
+*.db-shm
+*.npy
+*.pkl
+**/models/
+**/cache/
+DataScience for lawyers/final/texts/
